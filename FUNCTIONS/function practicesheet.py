@@ -172,7 +172,7 @@ print("Sum of no.:", sum(num))
 '''
 
 #14] Reverse a number:---
-
+'''
 def rev(n):
     rev = 0
     while n > 0:
@@ -183,7 +183,7 @@ def rev(n):
 
 num = int(input("Enter a number: "))
 print("Reverse number:", rev(num))
-    
+'''    
 
 
 
