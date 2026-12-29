@@ -27,11 +27,3 @@ if num % 2== 0:
     print("Even number")    
 else:
     print("Odd number") 
-
- #
-year = int(input("Enter year: "))
-if year % 100 == 0 and year % 400 == 0:
-    print("leap year")
-    ''
-
-
