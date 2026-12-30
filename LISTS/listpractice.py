@@ -48,3 +48,22 @@ for i in n:
         count += 1
 print(f"occurrence: {count}")
 '''
+#5] Print Elements at Even Indices:---
+
+n = [10,20,30,40,50,60]
+
+result = []
+
+for i in range(len(n)):
+    if i % 2 == 0:
+        result.append(n[i])
+
+print(result)
+ 
+
+
+
+
+
+
+
