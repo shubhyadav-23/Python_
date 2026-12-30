@@ -25,3 +25,16 @@ for i in n:
 print(f"positive no:{positive}")
 print(f"negative no:{negative}")
 '''
+#3] Calculate the Average:---
+'''
+n = [10,20,30,40]
+
+total = 0
+
+for i in n:
+    total += i
+
+average = total / len(n)
+
+print(f"average: {average}")
+'''
