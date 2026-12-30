@@ -164,9 +164,39 @@
 # print(l)
 '''
 
-#
+#Searching :----
+#1] linear search:
+#2] binary search:
 
-    
+#1] linear search:-
+'''
+a = [12,23,45,56,78,89]
+
+target = int(input("please emter your number: "))
+for i in a:
+    if a[i] == target:
+        print("element found")
+        break
+    else:
+        print("enrt no:- ")
+'''
+#2] binary search:-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
