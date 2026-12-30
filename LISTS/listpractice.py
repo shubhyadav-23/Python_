@@ -10,3 +10,18 @@ for i in n:
 
 print(f"smallest no is: {small}")
 '''
+#2] Count Positive and Negative Number:---
+'''
+n = [10,-5,20,-8,0,7]
+
+positive = 0
+negative = 0
+
+for i in n:
+    if i > 0:
+        positive += 1
+    elif i < 0:
+        negative += 1
+print(f"positive no:{positive}")
+print(f"negative no:{negative}")
+'''
