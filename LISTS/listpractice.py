@@ -38,3 +38,13 @@ average = total / len(n)
 
 print(f"average: {average}")
 '''
+#4] Count occurrences of an element:---
+'''
+n = [2,4,2,6,2,8]
+num = 2
+count = 0  
+for i in n:
+    if i == num:
+        count += 1
+print(f"occurrence: {count}")
+'''
